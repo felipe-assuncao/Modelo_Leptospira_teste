@@ -14,3 +14,4 @@ O fluxo consiste em:
 - Python 3.10
 - Scikit-Learn (SVR, StandardScaler)
 - NumPy
+- Pandas
